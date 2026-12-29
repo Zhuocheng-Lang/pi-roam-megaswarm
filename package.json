@@ -1,0 +1,30 @@
+{
+  "name": "pi-roam-megaswarm",
+  "version": "0.0.1",
+  "description": "Pi Roam megaswarm plugin — Mega swarm this! Swarm it! Zerg it! (Placeholder package)",
+  "license": "MPL-2.0",
+  "author": "biskwit",
+  "keywords": [
+    "pi-roam",
+    "pi-roam-plugin",
+    "megaswarm",
+    "xqc",
+    "swarm"
+  ],
+  "homepage": "https://github.com/Zhuocheng-Lang/pi-roam-megaswarm#readme",
+  "bugs": {
+    "url": "https://github.com/Zhuocheng-Lang/pi-roam-megaswarm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zhuocheng-Lang/pi-roam-megaswarm.git"
+  },
+  "files": [
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  }
+}
